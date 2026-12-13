@@ -1,5 +1,7 @@
 # MiryoLove Server
 
+[🇺🇸/🇬🇧 English](README.md) | [🇫🇷 Français](README.fr.md) | [🇷🇺 Русский язык](README.ru.md)
+
 MiryoLove Server is the backend and REST API foundation for the MiryoLove ecosystem. It provides account registration and sign-in, server-side sessions, profiles, chats, messages, PostgreSQL persistence, optional Google and Yandex OAuth, and the authenticated MiryoLove AI endpoint.
 
 The website is a separate project in `../MiryoLove AI Web`. English is the default interface language; Russian is also supported. The server starts the existing Python model script as one persistent local runtime when the first authenticated AI request arrives.
@@ -336,4 +338,5 @@ scripts/backup.sh Encrypted local PostgreSQL/source backup; scheduling is manual
 
 ## Documentation languages
 
+- French: [README.fr.md](README.fr.md)
 - Russian: [README.ru.md](README.ru.md)
